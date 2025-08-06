@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HEADHUNTER PACKS | Free Fire Sensitivity Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+    }
+    header {
+      background-color: #001f3f;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #00bfff;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background-color: #002a4e;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #00bfff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .store-item {
+      background-color: #1a1f2b;
+      border: 1px solid #003366;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    .store-item h3 {
+      margin-top: 0;
+      color: #00bfff;
+    }
+    .store-item button {
+      background-color: #00bfff;
+      color: #0d1117;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+    .generator-form {
+      background-color: #1a1f2b;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+    .generator-form input,
+    .generator-form select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #003366;
+      background-color: #0d1117;
+      color: #e6edf3;
+      border-radius: 5px;
+    }
+    .result {
+      background-color: #003366;
+      padding: 15px;
+      border-radius: 5px;
+      font-family: monospace;
+      white-space: pre-wrap;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #001f3f;
+      color: #888;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HEADHUNTER PACKS</h1>
+    <p>The Ultimate Free Fire Sensitivity Store</p>
+  </header>
+  <nav>
+    <a href="#store">Store</a>
+    <a href="#generator">Generator</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="store" class="section">
+    <h2>Buy Sensitivity Packs</h2>
+
+    <div class="store-item">
+      <h3>Android Headshot Sensitivity</h3>
+      <p>Perfectly tuned for Android devices. Dominate every match.</p>
+      <p><strong>Price:</strong> $10</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+        <input type="hidden" name="cmd" value="_xclick" />
+        <input type="hidden" name="business" value="your-paypal-email@example.com" />
+        <input type="hidden" name="item_name" value="Android Headshot Sensitivity Pack" />
+        <input type="hidden" name="amount" value="10.00" />
+        <input type="hidden" name="currency_code" value="USD" />
+        <button type="submit">Buy Now</button>
+      </form>
+    </div>
+
+    <div class="store-item">
+      <h3>iOS Headshot Sensitivity</h3>
+      <p>Optimized for iPhones. Clean shots. High accuracy.</p>
+      <p><strong>Price:</strong> $10</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+        <input type="hidden" name="cmd" value="_xclick" />
+        <input type="hidden" name="business" value="your-paypal-email@example.com" />
+        <input type="hidden" name="item_name" value="iOS Headshot Sensitivity Pack" />
+        <input type="hidden" name="amount" value="10.00" />
+        <input type="hidden" name="currency_code" value="USD" />
+        <button type="submit">Buy Now</button>
+      </form>
+    </div>
+
+    <div class="store-item">
+      <h3>Emulator Pack</h3>
+      <p>High precision for PC players using emulators. Feels like mobile.</p>
+      <p><strong>Price:</strong> $10</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+        <input type="hidden" name="cmd" value="_xclick" />
+        <input type="hidden" name="business" value="your-paypal-email@example.com" />
+        <input type="hidden" name="item_name" value="Emulator Sensitivity Pack" />
+        <input type="hidden" name="amount" value="10.00" />
+        <input type="hidden" name="currency_code" value="USD" />
+        <button type="submit">Buy Now</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="generator" class="section">
+    <h2>Free Sensitivity Generator</h2>
+    <form class="generator-form" id="sensitivityForm">
+      <label for="device">Device Type:</label>
+      <select id="device" name="device" required>
+        <option value="android">Android</option>
+        <option value="ios">iOS</option>
+        <option value="emulator">Emulator</option>
+      </select>
+
+      <label for="dpi">Your Device DPI:</label>
+      <input type="number" id="dpi" name="dpi" placeholder="e.g. 320" min="50" max="1000" required />
+
+      <label for="playstyle">Your Playstyle:</label>
+      <select id="playstyle" name="playstyle" required>
+        <option value="rusher">Rusher</option>
+        <option value="sniper">Sniper</option>
+        <option value="balanced">Balanced</option>
+      </select>
+
+      <button type="submit">Generate Sensitivity</button>
+    </form>
+
+    <div id="result" class="result" style="display:none;"></div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2025 HEADHUNTER PACKS. All rights reserved.</p>
+    <p>Email: support@headhunterpacks.gg</p>
+  </footer>
+
+  <script>
+    // Sensitivity presets for different devices and playstyles
+    const sensitivityPresets = {
+      android: {
+        rusher: { general: 100, redDot: 95, 2xScope: 90, 4xScope: 85, sniper: 70, freeLook: 80 },
+        sniper: { general: 90, redDot: 85, 2xScope: 80, 4xScope: 75, sniper: 100, freeLook: 75 },
+        balanced: { general: 95, redDot: 90, 2xScope: 85, 4xScope: 80, sniper: 85, freeLook: 80 }
+      },
+      ios: {
+        rusher: { general: 105, redDot: 100, 2xScope: 95, 4xScope: 90, sniper: 75, freeLook: 85 },
+        sniper: { general: 95, redDot: 90, 2xScope: 85, 4xScope: 80, sniper: 105, freeLook: 80 },
+        balanced: { general: 100, redDot: 95, 2xScope: 90, 4xScope: 85, sniper: 90, freeLook: 85 }
+      },
+      emulator: {
+        rusher: { general: 80, redDot: 75, 2xScope: 70, 4xScope: 65, sniper: 60, freeLook: 65 },
+        sniper: { general: 70, redDot: 65, 2xScope: 60, 4xScope: 55, sniper: 80, freeLook: 60 },
+        balanced: { general: 75, redDot: 70, 2xScope: 65, 4xScope: 60, sniper: 70, freeLook: 65 }
+      }
+    };
+
+    // Adjust sensitivity based on DPI
+    function adjustSensitivity(value, dpi) {
+      // Base DPI = 320; scale linearly
+      const baseDPI = 320;
+      return Math.min(150, Math.max(20, (value * dpi) / baseDPI));
+    }
+
+    document.getElementById('sensitivityForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const device = document.getElementById('device').value;
+      const dpi = Number(document.getElementById('dpi').value);
+      const playstyle = document.getElementById('playstyle').value;
+
+      const preset = sensitivityPresets[device][playstyle];
+
+      if (!preset) {
+        alert('Invalid selection, please try again.');
+        return;
+      }
+
+      // Adjust sensitivity values based on DPI
+      const adjusted = {};
+      for (const [key, val] of Object.entries(preset)) {
+        adjusted[key] = adjustSensitivity(val, dpi).toFixed(1);
+      }
+
+      const resultText = `
+Your Custom Sensitivity Settings:
+
+General: ${adjusted.general}
+Red Dot: ${adjusted.redDot}
+2x Scope: ${adjusted['2xScope']}
+4x Scope: ${adjusted['4xScope']}
+Sniper Scope: ${adjusted.sniper}
+Free Look: ${adjusted.freeLook}
+      `.trim();
+
+      const resultDiv = document.getElementById('result');
+      resultDiv.textContent = resultText;
+      resultDiv.style.display = 'block';
+      resultDiv.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
